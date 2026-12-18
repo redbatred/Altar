@@ -8,6 +8,7 @@ A one-player card game against a computer opponent, played in the browser. You a
 - Turn-based play against a CPU opponent that plays a matching card when it has one and draws when it does not
 - Hand limit of 10 cards, with on-screen hints for the current turn
 - Altar with stacked cards, win and game-over sequences, explosion particle effects and a play-again button
+- Player score kept between rounds
 - Sound effects and two soundtrack files
 - Window resizing handled by the Phaser scale manager
 
@@ -35,7 +36,7 @@ A one-player card game against a computer opponent, played in the browser. You a
 - `gameUI` and `gameHints`: buttons, score and on-screen messages
 - `scenes/GameOver.js`: win and game-over sequences
 
-`src/game/EventBus.js` passes events between the React shell and the Phaser scenes.
+`src/game/EventBus.js` lets the Phaser scenes tell the React shell when a scene is ready.
 
 ## Run locally
 
