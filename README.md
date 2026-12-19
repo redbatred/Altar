@@ -1,3 +1,5 @@
+![The Altar table: the altar and deck in the middle, the CPU hand at the top, the player hand at the bottom, a score panel and End Turn button](docs/media/table.jpg)
+
 # Altar
 
 A one-player card game against a computer opponent, played in the browser. You and the CPU take turns throwing cards onto an altar at the centre of the table. The first to empty their hand wins.
